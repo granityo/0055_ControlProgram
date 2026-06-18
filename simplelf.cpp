@@ -9,3 +9,6 @@ int main() {
     // Inisialisasi seed random dengan waktu sekarang
     srand(time(0));
 
+    // Menghasilkan bilangan acak antara 0 sampai 9
+    x = rand() % 10;
+
