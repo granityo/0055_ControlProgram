@@ -18,4 +18,8 @@ int main() {
         cout << "Nilai x sudah dikoreksi menjadi : " << x << endl;
     }
 
- 
+    // Cetak hasil akhir
+    cout << "Bilangan yang diberikan = " << x << endl;
+
+    return 0;
+}
